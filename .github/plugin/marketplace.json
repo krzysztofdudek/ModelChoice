@@ -1,0 +1,17 @@
+{
+  "name": "model-choice",
+  "owner": {
+    "name": "Krzysztof Dudek"
+  },
+  "plugins": [
+    {
+      "name": "model-choice",
+      "source": "./",
+      "description": "Before an agent raises another agent, pick its model and effort from one short table.",
+      "version": "0.1.0",
+      "skills": [
+        "./skills/model-choice"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "model-choice",
+  "owner": {
+    "name": "Krzysztof Dudek"
+  },
+  "metadata": {
+    "description": "Before an agent raises another agent, pick its model and effort from one short table."
+  },
+  "plugins": [
+    {
+      "name": "model-choice",
+      "source": "./",
+      "description": "Before an agent raises another agent, pick its model and effort from one short table."
+    }
+  ]
+}

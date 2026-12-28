@@ -1,0 +1,13 @@
+{
+  "name": "model-choice",
+  "version": "0.1.0",
+  "description": "Before an agent raises another agent, pick its model and effort from one short table.",
+  "author": {
+    "name": "Krzysztof Dudek"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/krzysztofdudek/ModelChoice",
+  "repository": "https://github.com/krzysztofdudek/ModelChoice",
+  "displayName": "Model Choice",
+  "skills": "./skills/"
+}
