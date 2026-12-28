@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "command": "f=\"${CURSOR_PLUGIN_ROOT}/hooks/model-choice.cjs\"; [ ! -f \"$f\" ] || node \"$f\" list cursor 2>/dev/null; exit 0"
+      }
+    ]
+  }
+}

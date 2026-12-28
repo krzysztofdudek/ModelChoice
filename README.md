@@ -12,6 +12,8 @@ A skill for coding agents. Before an agent raises another agent, it picks that a
 | When the weaker one failed at this very task | Sonnet 5.6 low, then Opus 5.6 low, then Opus 5.6 high |
 | Fable, xhigh and max | Only when the person asks |
 
+Two hooks come with the plugin and need Node.js: one gives your agent the short list when a session starts (in Claude Code and Codex also after a clear or a compaction), and one, in Claude Code and Codex only, stops a call for Opus at high, or for Fable, xhigh or max, until the order says why.
+
 ## Where the table comes from
 
 The list comes from independent boards that let agents do real work and publish the result and the price for each effort. It names the cheapest option that does the work. An agent of mine repeats this every day and releases a new version when a pick changes.

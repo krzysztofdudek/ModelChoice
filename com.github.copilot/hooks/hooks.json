@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "f=\"${PLUGIN_ROOT}/hooks/model-choice.cjs\"; [ ! -f \"$f\" ] || node \"$f\" list copilot 2>/dev/null; exit 0",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 (2026-12-28)
+
+Added two hooks: your agent now gets the short list of picks when a session starts, and in Claude Code and Codex a call for Opus at high, or for Fable, xhigh or max, is stopped until the order says why.
+
 ## 0.3.0 (2026-12-28)
 
 The picks now come from independent boards and no longer from the record of my own agents. Design, the hardest code and an unknown cause: Opus 5.6 at low, before at high. Mechanical work: Sonnet 5.6 at low, before Haiku 5.5. Open work has no row of its own any more.

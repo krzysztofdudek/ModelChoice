@@ -12,3 +12,5 @@ jobs:
           version="$(sed -n 's/^## \([0-9][^ ]*\) .*/\1/p' CHANGELOG.md | head -1)"
           for file in plugin.json .claude-plugin/plugin.json .cursor-plugin/plugin.json .antigravity-plugin/plugin.json; do test "$(jq -r .version "$file")" = "$version"; done
           test "$(jq -r '.plugins[0].version' .github/plugin/marketplace.json)" = "$version"
+      - name: The hooks, and the tables name the picks of the list
+        run: node --test test/hooks.test.cjs
