@@ -80,6 +80,6 @@ Before you raise another agent, open the skill model-choice.
 
 ## When the table changes
 
-I change it when a new model comes out or when my history has more to say. Nothing updates it by itself.
+An agent of mine looks every day for new, retired or repriced models, and at my own history. When a pick should change, it releases a new version. The leading and review rows change only when I say so.
 
 [MIT](LICENSE). Made by [Krzysztof Dudek](https://github.com/krzysztofdudek).
