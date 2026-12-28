@@ -12,7 +12,7 @@ A skill for coding agents. Before an agent raises another agent, it picks that a
 | When the weaker one failed at this very task | Sonnet 5.6 low, then Opus 5.6 low, then Opus 5.6 high |
 | Fable, xhigh and max | Only when the person asks |
 
-Two hooks come with the plugin and need Node.js: one gives your agent the short list when a session starts (in Claude Code and Codex also after a clear or a compaction), and one, in Claude Code and Codex only, stops a call for Opus at high, or for Fable, xhigh or max, until the order says why.
+Two hooks come with the plugin and need Node.js: one gives your agent the short list when a session starts (in Claude Code and Codex also after a clear or a compaction), and one, in Claude Code and Codex only, stops a call for Opus at high, or for Fable, xhigh or max, until the order says why. In T3 Code it also stops, once, a message to a thread on this computer that already runs that strong (Node.js 22.13 or newer).
 
 ## Where the table comes from
 

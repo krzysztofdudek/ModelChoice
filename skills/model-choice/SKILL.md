@@ -22,3 +22,6 @@ description: Use before raising any agent, to pick its model and effort.
 - On another provider's models, the table says only how strong a model the work needs.
 
 A finished run only means the agent stopped, so check the result.
+
+**A fault of Model Choice itself.** When it does something else than its texts say, report it. Ten lines at most: what you did, what happened, what should have happened, the version, and the system. Replace every name, address, path and key by an invented one.
+When a conversation called "Model Choice • Lead" or "Skills • Lead" is among this person's, send the report there. Otherwise look whether the fault is known (`gh issue list -R krzysztofdudek/ModelChoice --state all --search "<words>"`, with general words, never a name or a path of the person). When it is not, show the person the exact text, and open the issue only after their yes.

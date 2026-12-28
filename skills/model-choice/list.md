@@ -6,3 +6,4 @@ When you raise an agent, name its model and effort. When two lines fit, take the
 - review: same as the work it reviews
 - it failed at this task: next stronger in this list
 - Fable, xhigh, max: only when the person asked
+- new work: a fresh agent, not a message to an old one that runs stronger than this list says
