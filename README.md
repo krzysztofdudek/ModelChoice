@@ -4,6 +4,7 @@ A skill for coding agents. Before an agent raises another agent, it picks that a
 
 | Kind of work | Model and effort |
 |---|---|
+| Leading: splitting work, handing it out, judging what comes back | Opus 5.6, low |
 | A single lookup or check | Haiku 5.5, medium |
 | Mechanical work, where a test or a check decides | Haiku 5.5, medium |
 | Reading, searching, summarizing | Sonnet 5.6, low |
@@ -30,7 +31,7 @@ Some rows rest on a handful of agents:
 - **Analysis and judgement.** Few agents did it, on Opus and on Sonnet alike.
 - **Open work.** Fable 5.2 at high did a couple of tasks. Opus 5.6 at high did one, and it was sent back. Most open work went to Opus at xhigh, which the skill uses only when you ask.
 
-The review row is my own rule. In the history most reviews went to Opus 5.6, which is often stronger than this rule gives.
+The leading row and the review row are my own rules, not a result of the history. In the history most reviews went to Opus 5.6, which is often stronger than this rule gives.
 
 ## Install
 
