@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 (2026-12-28)
+
+The picks now come from independent boards and no longer from the record of my own agents. Design, the hardest code and an unknown cause: Opus 5.6 at low, before at high. Mechanical work: Sonnet 5.6 at low, before Haiku 5.5. Open work has no row of its own any more.
+
 ## 0.2.0 (2026-12-28)
 
 Added a row for the agent that leads others: Opus 5.6 at low.
